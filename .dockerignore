@@ -1,0 +1,6 @@
+.git
+build
+cmake-build-*
+cache
+*.txt
+!CMakeLists.txt

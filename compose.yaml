@@ -1,0 +1,15 @@
+services:
+  peer-a:
+    build: .
+    command: ["serve", "/data", "7000"]
+    volumes:
+      - peer-a-data:/data
+  peer-b:
+    build: .
+    command: ["serve", "/data", "7000"]
+    volumes:
+      - peer-b-data:/data
+
+volumes:
+  peer-a-data:
+  peer-b-data:
